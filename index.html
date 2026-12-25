@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8f5ef">
+    <meta name="description" content="Discover thoughtful everyday style and festive favourites for the whole family at Mahalaxmi Vastralay, Rajoun.">
+    <title>Mahalaxmi Vastralay | Clothes for every chapter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="announcement">A little something lovely for every day <span>✦</span> Shop local, feel wonderful</div>
+
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="Mahalaxmi Vastralay home">
+            <span class="brand-mark" aria-hidden="true">म</span>
+            <span class="brand-copy">
+                <strong>MAHALAXMI</strong>
+                <small>VASTRALAY · RAJOUN</small>
+            </span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="#shop">Shop all</a>
+            <a href="#shop" data-nav-category="women">Women</a>
+            <a href="#shop" data-nav-category="men">Men</a>
+            <a href="#shop" data-nav-category="kids">Kids</a>
+            <a href="#shop" data-nav-category="festive">Festive</a>
+        </nav>
+        <div class="header-actions">
+            <label class="search-box" for="search-input">
+                <span aria-hidden="true">⌕</span>
+                <input id="search-input" type="search" placeholder="Find your favourite…" autocomplete="off">
+            </label>
+            <button class="cart-button" id="open-cart" type="button" aria-label="Open shopping bag">
+                <span aria-hidden="true">Bag</span><span class="cart-count" id="cart-count">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span></span> A wardrobe with a little heart</p>
+                <h1 id="hero-title">Made for your<br><em>everyday moments.</em></h1>
+                <p class="hero-description">From slow Sunday mornings to the celebrations you’ll remember — find a look that feels like you.</p>
+                <a class="button button-dark" href="#shop">Find your new favourite <span aria-hidden="true">↗</span></a>
+                <div class="hero-note"><span class="note-star">✳</span> Carefully picked, always at home in Bihar.</div>
+            </div>
+            <div class="hero-art">
+                <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1100&q=85" alt="Beautifully detailed traditional Indian outfit">
+                <div class="hero-sticker"><span>YOUR</span><strong>kind<br>of style</strong><span>✳ ALWAYS</span></div>
+                <div class="hero-caption">A little colour. A lot of you.</div>
+            </div>
+            <div class="hero-sun" aria-hidden="true"></div>
+        </section>
+
+        <section class="promise-bar" aria-label="Why shop with us">
+            <div><span class="promise-icon">✳</span><p><strong>Picked with care</strong><small>Styles we’d wear ourselves</small></p></div>
+            <div><span class="promise-icon">♡</span><p><strong>For the whole family</strong><small>One happy place to shop</small></p></div>
+            <div><span class="promise-icon">⌂</span><p><strong>Right here in Rajoun</strong><small>Local shopping, lovely service</small></p></div>
+        </section>
+
+        <section class="category-section" aria-labelledby="category-heading">
+            <div class="section-heading">
+                <div><p class="eyebrow">A good place to start</p><h2 id="category-heading">What are we dressing for?</h2></div>
+                <a class="text-link" href="#shop">Explore all pieces <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="category-grid">
+                <button class="category-card category-women" type="button" data-category="women">
+                    <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=650&q=80" alt="" loading="lazy">
+                    <span class="category-label"><small>THE GOOD STUFF</small><strong>For her</strong><span>See the edit ↗</span></span>
+                </button>
+                <button class="category-card category-men" type="button" data-category="men">
+                    <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=650&q=80" alt="" loading="lazy">
+                    <span class="category-label"><small>LOOKING SHARP</small><strong>For him</strong><span>See the edit ↗</span></span>
+                </button>
+                <button class="category-card category-kids" type="button" data-category="kids">
+                    <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=650&q=80" alt="" loading="lazy">
+                    <span class="category-label"><small>LITTLE BIG STYLE</small><strong>For little ones</strong><span>See the edit ↗</span></span>
+                </button>
+                <button class="category-card category-festive" type="button" data-category="festive">
+                    <img src="https://images.unsplash.com/photo-1583391733956-6c78276477e5?auto=format&fit=crop&w=650&q=80" alt="" loading="lazy">
+                    <span class="category-label"><small>LET’S CELEBRATE</small><strong>Festive finds</strong><span>See the edit ↗</span></span>
+                </button>
+            </div>
+        </section>
+
+        <section class="shop-section" id="shop" aria-labelledby="shop-heading">
+            <div class="section-heading shop-heading">
+                <div><p class="eyebrow">A little something for everyone</p><h2 id="shop-heading">The latest lovelies<span class="heading-period">.</span></h2></div>
+                <label class="sort-control" for="sort-select">Sort by
+                    <select id="sort-select" aria-label="Sort products">
+                        <option value="featured">Featured</option>
+                        <option value="low-high">Price: low to high</option>
+                        <option value="high-low">Price: high to low</option>
+                    </select>
+                </label>
+            </div>
+            <div class="filter-row" id="filter-row" aria-label="Filter products by category">
+                <button class="filter-chip active" type="button" data-filter="all" aria-pressed="true">Everything</button>
+                <button class="filter-chip" type="button" data-filter="women" aria-pressed="false">Women</button>
+                <button class="filter-chip" type="button" data-filter="sarees" aria-pressed="false">Sarees</button>
+                <button class="filter-chip" type="button" data-filter="men" aria-pressed="false">Men</button>
+                <button class="filter-chip" type="button" data-filter="kids" aria-pressed="false">Kids</button>
+                <button class="filter-chip" type="button" data-filter="festive" aria-pressed="false">Festive</button>
+            </div>
+            <div class="product-grid" id="product-grid" aria-live="polite"></div>
+            <p class="empty-state" id="empty-state" hidden>We couldn’t find that one. Try another search — there are plenty of lovely things here.</p>
+        </section>
+
+        <section class="visit-banner">
+            <div class="visit-sparkle" aria-hidden="true">✳</div>
+            <div><p class="eyebrow">A real shop, with real people</p><h2>Come say hello.</h2><p>Good clothes are even better when you can see them up close. We’d love to help you find your fit.</p></div>
+            <a class="button button-light" href="https://maps.google.com/?q=Rajoun,+Banka,+Bihar+813107" target="_blank" rel="noreferrer">Find us in Rajoun <span aria-hidden="true">↗</span></a>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="footer-main">
+            <div class="footer-brand"><a class="brand brand-light" href="#"><span class="brand-mark" aria-hidden="true">म</span><span class="brand-copy"><strong>MAHALAXMI</strong><small>VASTRALAY · RAJOUN</small></span></a><p>Style, quality and a little bit of heart. Thank you for shopping local.</p></div>
+            <div class="footer-contact"><h3>Come find us</h3><p>Rajoun, Banka, Bihar — 813107</p><a href="tel:+916420355701">+91 64203 55701</a><a href="mailto:mvofficialclothingshop@gmail.com">mvofficialclothingshop@gmail.com</a></div>
+            <div class="footer-hours"><h3>Need a hand?</h3><p>We’re happy to help with sizing, an order or just a little style advice.</p><a href="https://wa.me/916420355701" target="_blank" rel="noreferrer">Message us on WhatsApp ↗</a></div>
+        </div>
+        <div class="footer-bottom"><span>© <span id="year">2026</span> Mahalaxmi Vastralay. Made with care in Rajoun.</span><span>STYLE <i>•</i> QUALITY <i>•</i> TRUST</span></div>
+    </footer>
+
+    <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-labelledby="cart-title" aria-hidden="true">
+        <div class="cart-header"><div><p class="eyebrow">Your good choices</p><h2 id="cart-title">Your bag <span id="cart-title-count">(0)</span></h2></div><button class="icon-button" id="close-cart" type="button" aria-label="Close shopping bag">×</button></div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-empty" id="cart-empty"><span aria-hidden="true">♡</span><h3>Your bag’s having a quiet day.</h3><p>Let’s find something that feels like you.</p><button class="button button-dark" id="continue-shopping" type="button">Explore the collection</button></div>
+        <div class="cart-bottom" id="cart-bottom" hidden>
+            <div class="cart-total"><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></div>
+            <p class="shipping-note">Delivery details and any applicable charges can be confirmed with us on WhatsApp.</p>
+            <form id="checkout-form" class="checkout-form">
+                <label>Your name<input name="customerName" type="text" placeholder="How should we address you?" required maxlength="80"></label>
+                <label>Phone number<input name="customerPhone" type="tel" placeholder="10-digit mobile number" required pattern="[0-9 +()-]{10,16}" maxlength="16"></label>
+                <label>Delivery address<textarea name="customerAddress" placeholder="House, street, town and PIN code" required maxlength="240" rows="2"></textarea></label>
+                <button class="button button-dark checkout-button" type="submit">Place order on WhatsApp <span aria-hidden="true">↗</span></button>
+                <p class="checkout-note">Your order will open as a message for us to confirm. No payment is taken on this website.</p>
+            </form>
+        </div>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
